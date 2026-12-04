@@ -198,7 +198,7 @@ const CONTENT = {
     {
       id: "visual", title: "Audio-visual & ICT", for: ["stage", "it"],
       summary: "Production for five Sunday Masses.",
-      skills: ["AV lead for five Sunday Masses", "Outdoor worship under tents during 2025 construction", "Event video & photography", "Sole ICT support for the parish office", "Website design (cathedral site)"],
+      skills: ["AV lead for five Sunday Masses", "Live video switching and PTZ camera operation", "Outdoor worship under tents during 2025 construction", "Event video & photography", "Sole ICT support for the parish office", "Website design (cathedral site)"],
       tools: ["Canon EOS R100", "Canon EOS 60D", "Linux", "Networking"],
     },
     {
@@ -369,6 +369,11 @@ const CONTENT = {
     { src: "assets/av/midas-rear.jpg", caption: "Rear of the Midas M32: microphone inputs and speaker outputs" },
     { src: "assets/av/equipment-rack.jpg", caption: "TASSO wireless-mic receivers, MagnImage LED screen processor, 8-channel power control and DSP controller" },
     { src: "assets/av/amplifiers.jpg", caption: "Three TASSO PA3250 four-channel amplifiers driving the cathedral speakers" },
+    { src: "assets/av/video-switcher.jpg", caption: "HDMI video switcher: cutting between camera feeds live, with preview and auto/cut transitions" },
+    { src: "assets/av/ptz-controller.jpg", caption: "Dahua PTZ joystick, for panning, tilting and zooming the ceiling cameras during a service" },
+    { src: "assets/av/ptz-camera.jpg", caption: "One of the ceiling-mounted PTZ cameras I operate" },
+    { src: "assets/av/line-array-speaker.jpg", caption: "TASSO line-array column speaker, wall-mounted for even coverage across the nave" },
+    { src: "assets/av/wireless-mics.jpg", caption: "TASSO P-920 handheld wireless microphones" },
     { src: "assets/av/team.jpg", caption: "With the TASSO engineers, a colleague and the contractor in the control room" },
   ],
   projects: [
