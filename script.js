@@ -193,7 +193,9 @@
     </article>`).join(""));
   $("#film-list")?.addEventListener("click", (e) => {
     const b = e.target.closest(".film__frame"); if (!b) return;
+    const wrap = b.closest(".film");
     b.outerHTML = `<div class="film__frame"><iframe src="https://drive.google.com/file/d/${encodeURIComponent(b.dataset.id)}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(b.getAttribute("aria-label"))}"></iframe></div>`;
+    wrap?.querySelector(".film__meta")?.insertAdjacentHTML("afterbegin", `<p class="film__hint">Press the ▶ inside the player above to start it</p>`);
   });
 
   html("#further", (C.furtherWork || []).map((f) => `<div class="control"><b class="plain">${esc(f.title)}</b><span>${esc(f.text)}</span><em class="fig">${esc(f.figure)}</em></div>`).join(""));
@@ -263,7 +265,7 @@
   if (!R || !R.photos?.length) $("#av-firstrig")?.remove();
   html("#gallery", gallery.map((p, i) => `
     <button data-i="${av.length + i}" aria-label="Open photo: ${esc(p.caption)}">
-      <img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy">
+      <img src="${esc(p.src)}" alt="${esc(p.caption)}">
       <span class="ph-info"><b>${esc(p.caption)}</b>${p.story ? `<i>${esc(p.story)}</i>` : ""}${camLine(p) ? `<small>${esc(camLine(p))}</small>` : ""}</span>
     </button>`).join(""));
   const lb = $("#lightbox"), lbImg = $("img", lb), lbCap = $("figcaption", lb);

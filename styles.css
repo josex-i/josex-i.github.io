@@ -813,3 +813,6 @@ p { margin: 0 0 1em; }
 .contact.mosaic-field::before { opacity: .05; }
 @keyframes mosaic-drift { to { background-position: 56px 56px; } }
 @media (prefers-reduced-motion: reduce) { .mosaic-field::before { animation: none; } }
+
+/* Film hint: shown once a Drive player is loaded, since Drive's own player needs a second click to start */
+.film__hint { color: #f5c46b !important; font: 500 .78rem var(--mono) !important; letter-spacing: .02em; margin: 0 0 8px !important; }
