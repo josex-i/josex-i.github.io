@@ -198,8 +198,8 @@ const CONTENT = {
     {
       id: "visual", title: "Audio-visual & ICT", for: ["stage", "it"],
       summary: "Production for five Sunday Masses.",
-      skills: ["AV lead for five Sunday Masses", "Live video switching and PTZ camera operation", "Outdoor worship under tents during 2025 construction", "Event video & photography", "Sole ICT support for the parish office", "Website design (cathedral site)"],
-      tools: ["Canon EOS R100", "Canon EOS 60D", "Linux", "Networking"],
+      skills: ["AV lead for five Sunday Masses", "Live video switching and PTZ camera operation", "Motion graphics for the LED screen (Christmas & New Year countdowns)", "Outdoor worship under tents during 2025 construction", "Event video & photography", "Sole ICT support for the parish office", "Website design (cathedral site)"],
+      tools: ["Canon EOS R100", "Canon EOS 60D", "Adobe After Effects", "Linux", "Networking"],
     },
     {
       id: "ai", title: "AI-assisted building", for: ["finance", "admin", "it"],
@@ -310,6 +310,8 @@ const CONTENT = {
     { id: "1Et_isAUNUVD9XtQwAe4Kb1ncZnZJMY8Y", title: "The Upriser", note: "Taekwondo tournament coverage", tag: "Sport" },
     { id: "1N41iroiaGLKeuxLlFVFPzeQcSH9mu18J", title: "St. Charles Lwanga Secondary School", note: "School feature", tag: "Education" },
     { id: "1egX0rsHbaJr1X_xFKYcUoyRNUpqpLumt", title: "Jaramogi Oginga Odinga Teaching & Referral Hospital", note: "Hospital feature", tag: "Health" },
+    // "A Day at the Control Room" (1O-bhisCOPm2gfn5RqNdrbpOCBdfloIe1) waits here until it's shared
+    // as "Anyone with the link" in Google Drive — add its line back once that's done.
   ],
 
   furtherWork: [
@@ -359,6 +361,15 @@ const CONTENT = {
     caption: "In the old control room with a colleague: running the mixer and projecting the hymn lyrics live during Mass.",
     photos: ["assets/av/control-room-2021-a.jpg", "assets/av/control-room-2021-b.jpg"],
   },
+  /* The gear it started on, before the TASSO/Midas upgrade shown above */
+  firstRig: {
+    title: "Where it started",
+    caption: "Before the Midas M32 and the TASSO system, this Yamaha MG166Cx mixer and this XP5000 power amplifier were the first equipment I ran in the control room.",
+    photos: [
+      { src: "assets/av/first-amplifier.jpg", caption: "The first power amplifier: an XP5000" },
+      { src: "assets/av/first-mixer.jpg", caption: "The first mixing desk: a Yamaha MG166Cx" },
+    ],
+  },
 
   /* The cathedral's sound & video desk (shown as captioned cards) */
   avTitle: "The sound & video desk I run",
@@ -379,10 +390,18 @@ const CONTENT = {
   projects: [
     {
       title: "St. Theresa's Cathedral Website",
-      category: "visual",
+      category: "Web design",
       image: "assets/projects/cathedral-website.jpg",
       description: "Designed and built a modern, mobile-friendly website for the cathedral: Mass times, office hours, contacts and directions.",
       outcome: "Parishioners find service times and directions on any phone.",
+      link: "",
+    },
+    {
+      title: "2025–2026 Cathedral Renovation",
+      category: "Administration",
+      image: "assets/renovation/nave-renovated.jpg",
+      description: "Registered every contractor quotation for the renovation works as it came in, tracked to payment, while the cathedral itself was rebuilt around daily parish life.",
+      outcome: "27 quotations and 395 item lines worth KSh 6,902,897, all recorded as paid with a nil balance.",
       link: "",
     },
   ],
@@ -397,6 +416,12 @@ const CONTENT = {
     { src: "assets/photos/photo-02.jpg", caption: "St. Theresa's Cathedral, Kibuye" },
     { src: "assets/photos/photo-05.jpg", caption: "The church chandelier" },
     { src: "assets/photos/photo-06.jpg", caption: "The sanctuary" },
+    { src: "assets/renovation/grotto-before.jpg", caption: "The Marian grotto, under construction" },
+    { src: "assets/renovation/grotto-after.jpg", caption: "The finished Marian grotto", camera: "Canon EOS R100", lens: "RF-S18-45mm F4.5-6.3 IS STM", settings: "f/9 · 1/160 s · ISO 100", taken: "8 May 2025" },
+    { src: "assets/renovation/nave-aisle.jpg", caption: "The sanctuary, from the aisle" },
+    { src: "assets/renovation/sanctuary-altar.jpg", caption: "The altar and sanctuary" },
+    { src: "assets/renovation/nave-renovated.jpg", caption: "The renovated nave" },
+    { src: "assets/renovation/hall-walkway.jpg", caption: "The newly paved walkway at the parish hall and arena" },
   ],
   audio: [],
 

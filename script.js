@@ -228,7 +228,7 @@
     <article class="project">
       <div class="project__media">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">` : ""}</div>
       <div class="project__body">
-        <div class="project__cat">Web design · ${esc(p.category)}</div>
+        <div class="project__cat">${esc(p.category)}</div>
         <h3>${esc(p.title)}</h3>
         <p>${esc(p.description)}</p>
         ${p.outcome ? `<p class="project__outcome">${esc(p.outcome)}</p>` : ""}
@@ -255,6 +255,12 @@
     <div class="archive__head"><h3>${esc(A.title)}</h3><span>${esc(A.date)}</span></div>
     <div class="archive__pair">${A.photos.map((src, i) => `<figure><img src="${esc(src)}" alt="${esc(A.caption)}" loading="lazy"></figure>`).join("")}</div>
     <p class="archive__caption">${esc(A.caption)}</p>` : "");
+  const R = C.firstRig;
+  html("#av-firstrig", R && R.photos?.length ? `
+    <div class="archive__head"><h3>${esc(R.title)}</h3></div>
+    <div class="archive__pair">${R.photos.map((p) => `<figure><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"><figcaption>${esc(p.caption)}</figcaption></figure>`).join("")}</div>
+    <p class="archive__caption">${esc(R.caption)}</p>` : "");
+  if (!R || !R.photos?.length) $("#av-firstrig")?.remove();
   html("#gallery", gallery.map((p, i) => `
     <button data-i="${av.length + i}" aria-label="Open photo: ${esc(p.caption)}">
       <img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy">

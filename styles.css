@@ -444,6 +444,8 @@ p { margin: 0 0 1em; }
 .archive__pair figure { margin: 0; overflow: hidden; border-radius: 4px; background: #000; position: relative; }
 .archive__pair img { width: 100%; aspect-ratio: 4/3; object-fit: cover; filter: sepia(.18) contrast(1.05) saturate(.85); }
 .archive__pair figure::after { content: ""; position: absolute; inset: 0; background: radial-gradient(110% 90% at 50% 45%, transparent 55%, rgb(0 0 0 / .5)); }
+.archive__pair figcaption { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; padding: 10px 12px; font: .76rem var(--mono); letter-spacing: .02em; color: #e9dcc4; }
+#av-firstrig { margin-top: clamp(40px, 6vw, 64px); }
 .archive__caption { margin-top: 14px; color: #a9a397; font: italic 400 1.15rem/1.4 var(--serif); max-width: 70ch; }
 @media (max-width: 640px) { .archive__pair { grid-template-columns: 1fr; } .studio .media-feature { margin: 6px 6px 24px; } .studio .media-feature img { aspect-ratio: 16/9; } }
 
