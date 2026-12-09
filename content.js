@@ -310,6 +310,7 @@ const CONTENT = {
     { id: "1Et_isAUNUVD9XtQwAe4Kb1ncZnZJMY8Y", title: "The Upriser", note: "Taekwondo tournament coverage", tag: "Sport" },
     { id: "1N41iroiaGLKeuxLlFVFPzeQcSH9mu18J", title: "St. Charles Lwanga Secondary School", note: "School feature", tag: "Education" },
     { id: "1egX0rsHbaJr1X_xFKYcUoyRNUpqpLumt", title: "Jaramogi Oginga Odinga Teaching & Referral Hospital", note: "Hospital feature", tag: "Health" },
+    { id: "1zbABeFptYYnKGIXN2BUfbIi3VPS_qVpW", title: "New Year Countdown", note: "Motion graphics rendered for the cathedral's LED screen, customized from an After Effects template", tag: "Motion graphics" },
     // "A Day at the Control Room" (1O-bhisCOPm2gfn5RqNdrbpOCBdfloIe1) waits here until it's shared
     // as "Anyone with the link" in Google Drive — add its line back once that's done.
   ],
