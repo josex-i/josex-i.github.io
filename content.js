@@ -82,7 +82,7 @@ const CONTENT = {
 
   /* ---------- 2b. TAILORED VERSIONS ----------
      Each version is the same site showing only what fits one kind of job.
-     Its link is  https://josex-i.github.io/?for=ID   (for example ?for=stage)
+     Its link is  https://joseph-omondi-otieno.github.io/?for=ID   (for example ?for=stage)
 
      HOW TO MAKE A NEW VERSION
        1. Copy one whole block below, from { to }, and paste it after the last one.

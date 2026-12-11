@@ -47,11 +47,11 @@ The same site can show only what fits one kind of job. Send the matching link wi
 
 | Version | Link |
 |---|---|
-| Finance & accounts | https://josex-i.github.io/?for=finance |
-| Administration | https://josex-i.github.io/?for=admin |
-| Guest services & front desk | https://josex-i.github.io/?for=guest |
-| IT support | https://josex-i.github.io/?for=it |
-| Stage, AV & events | https://josex-i.github.io/?for=stage |
+| Finance & accounts | https://joseph-omondi-otieno.github.io/?for=finance |
+| Administration | https://joseph-omondi-otieno.github.io/?for=admin |
+| Guest services & front desk | https://joseph-omondi-otieno.github.io/?for=guest |
+| IT support | https://joseph-omondi-otieno.github.io/?for=it |
+| Stage, AV & events | https://joseph-omondi-otieno.github.io/?for=stage |
 
 **Making a new version** (for example, hotel AV technician):
 
@@ -61,7 +61,7 @@ The same site can show only what fits one kind of job. Send the matching link wi
 3. Add your new id to the `for: [...]` list of every role, skill card, number and photo it should show,
    e.g. `for: ["stage", "hotel-av"]`. Anything with no `for:` list shows everywhere.
 4. Optional check (catches typos): in the VS Code terminal run `node --test tests/`. All tests should pass.
-5. Publish as usual. Your link is `https://josex-i.github.io/?for=hotel-av`.
+5. Publish as usual. Your link is `https://joseph-omondi-otieno.github.io/?for=hotel-av`.
 
 **Rebuilding the CV PDFs** (Claude normally does this): start the local preview, then run
 `node tools/build-cvs.cjs` and check them with `node tools/check-cvs.cjs`. The CV page `cv.html` uses
